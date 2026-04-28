@@ -1,0 +1,8 @@
+@media (min-width:576px) and (mx-width:767px) {
+    .h1{
+        font-size: 35px;
+    }
+    .nav-item{
+        background-color: aqua;
+    }
+}

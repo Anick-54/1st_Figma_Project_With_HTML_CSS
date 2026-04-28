@@ -1,0 +1,276 @@
+*{
+    font-family: "Open Sans", serif;
+}
+.navbar-nav{
+    gap: 60px;
+
+}
+
+
+.btn-danger{
+    font-size: 20px;
+    font-weight: 700;
+    padding: 0px 42px;
+    background-color: #E90024;
+}
+
+.bicon :hover{
+    background-color: #E90024;
+
+}
+.nav-link{
+    font-weight: 500;
+   
+}
+
+.nav-link:hover{
+   color: #E90024;
+}
+
+
+.active{
+    color: #E90024 !important;
+}
+.inta-part2{
+    width: 1320px;
+    height: 300px;
+    background-color: #F4F4F4;
+    border-radius: 30px;
+}
+.row-2{
+    margin-top: 100px;
+    margin-left: 80px;
+    display: flex;
+}
+.row-2 h4{
+    font-size: 45px;
+    font-weight: bold;
+}
+.row-2 p{
+    margin-left:10%;
+    font-size: 16px;
+}
+
+.text-part{
+    display: flex;
+    align-items: center;
+}
+.row h1{
+    width: 624px;
+    font-size: 65px;
+    font-weight: 700;
+}
+.row p{
+    width: 394px;
+}
+.col-3{
+    align-items: center;
+}
+
+.row h1 span{
+
+    color: #E90024;
+    font-weight: bolder;
+}
+.row button{
+    font-size: 20px;
+    font-weight: 700;
+}
+.row h2{
+    text-align: center;
+
+}
+
+.text-content{
+    margin: auto;
+    text-align: center;
+    width: 751px;
+    height: 152px;
+}
+.text-content h2{
+    font-size: 45px;
+    font-weight: 700;
+}
+.text-content p{
+    font-size: 16px;
+
+}
+
+
+
+.card{
+    border-radius: 30px;
+    height: 459px;
+}
+.card h4{
+    font-size: 25px;
+    font-weight: 700;
+    
+}
+.card p{
+    width: 303px;
+}
+.pol-content{
+    position: relative;
+    margin: auto;
+}
+
+.img-content{
+    float: right;
+}
+
+
+
+
+.choose-text{
+    margin: auto;
+    text-align: center;
+    width: 751px;
+    height: 78px;
+    
+
+}
+.Okay{
+   
+    display: flex;
+    gap: 10px;
+    
+    
+    
+}
+.imu-1 :hover{
+    background-color: #d7d1d2;
+    
+}
+.doller{
+    font-size: 45px;
+    font-weight: bold;
+}
+
+
+.choose-text h2{
+    font-size: 45px;
+    font-weight: 700;
+}
+.choose-text p{
+    font-size: 16px;
+
+}
+.content-x{
+    background-color: #F4F4F4;
+}
+.pump-content{
+    float: right;
+  
+}
+.work-text{
+    
+    margin: auto;
+    text-align: center;
+    width: 751px;
+    height: 78px;
+}
+.work-text h2{
+    font-size: 45px;
+    font-weight: 700;
+
+
+}
+.imp-text{
+    display: flex;
+    gap: 0px;
+   
+}
+.text-item{
+    margin: auto;
+    width: 751px;
+    text-align: center;
+}
+.text-item h2{
+    font-size: 45px;
+    font-weight: 700;
+}
+.text-item p{
+    font-size: 16px;
+    
+}
+/* .rec-1{
+    width: 340px;
+    height: 291px;
+    background-color: rgb(242, 238, 238);
+    margin: auto;
+} */
+ .ells-1{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+ }
+ .ells-1 h3{
+    font-size: 20px;
+    font-weight: 700;
+
+ }
+ .ells-1 img{
+    justify-content: space-between;
+ }
+ .card{
+    width: 424px;
+    height: 496px;
+ }
+ .foot-content{
+    background-color: #F4F4F4;
+ }
+ .p-content{
+    width: 233px;
+ }
+ /* .g-content{
+    align-items: center;
+ } */
+  .p2{
+    width: 366px;
+  }
+ .icon-part{
+    justify-content: space-between;
+   gap: 50px;
+ }
+ .p4 h4{
+    font-size: 20px;
+    font-weight: 700;
+ }
+.p4 p{
+    width: 150px;
+    height: 252px;
+    line-height: 40px;
+}
+.p5 h4{
+    font-size: 20px;
+    font-weight: 700;
+
+}
+/* .btn{
+    width: 112px;
+    height: 56px;
+    background-color: #E90024;
+    font-size: 20px;
+    font-weight: 200;
+} */
+ .g-content{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+ }
+.Folower{
+    display: flex;
+}
+.Sub-Content :hover{
+    background-color: #E90024;
+
+}
+.icon-part :hover{
+    background-color: rgb(135, 190, 222);
+
+    
+}
+.btn{
+    gap10px;
+}
